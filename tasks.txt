@@ -1,0 +1,8 @@
+# Priority To-Do List Data File
+# Format: id|priority|seq|category|deadline|title
+1|1|1|Academic|2026-11-27|Fix memory leak in DSA mini-project before viva
+2|2|2|Work|2026-11-28|Submit lab report and GitHub repository link
+3|3|3|Study|2026-11-30|Revise binary heap heapify_up and heapify_down
+4|4|4|Personal|2026-12-03|Organize workspace folders and backup notes
+5|5|5|General|None|Explore Fibonacci heap amortized complexity
+

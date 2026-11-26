@@ -1,0 +1,18 @@
+# Compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+todo_app
+test_suite
+
+# Temporary test artifacts
+test_tasks_tmp.txt
+test_tasks_roundtrip.txt
+
+# Editor / IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
